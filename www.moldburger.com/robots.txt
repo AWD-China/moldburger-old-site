@@ -1,0 +1,4 @@
+User-agent: *
+Allow: / 
+Sitemap: https://www.moldburger.com/sitemap.xml
+Sitemap: https://www.moldburger.com/sitemap-image.xml

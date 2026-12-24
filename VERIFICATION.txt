@@ -1,0 +1,48 @@
+VERIFICATION — moldburger.com full backup, 21 December 2026
+
+Method: recursive mirror seeded with every URL in the live sitemap.xml
+(156 URLs) plus sitemap.html, sitemap-image.xml, robots.txt, then every
+linked page and page requisite (images/CSS/JS/fonts/downloads), including
+assets hosted on style.trade-cloud.com.cn and i.trade-cloud.com.cn.
+Second pass fetched assets only referenced from onerror handlers, inline
+JavaScript and a JS redirect (thank.html, noimage.gif, product_01/02.png,
+home_5.png, jquery-1.9.1.min.js, www /Template/200/ CSS+JS).
+
+CHECKS AND RESULTS
+------------------
+1. Sitemap coverage:        156 / 156 sitemap URLs present as local files.
+                            185 HTML pages total (sitemap pages + pagination,
+                            category, thank.html and other linked pages).
+2. Local reference audit:   19,696 local references (href/src/action/poster,
+                            inline url(), CSS url()/@import across all
+                            185 HTML + 26 CSS files) resolve to a local file.
+                            Broken local references: 0.
+3. Image integrity:         429 image files checked by magic bytes
+                            (WebP/PNG/JPG/GIF/ICO). Corrupt: 0.
+4. Empty files:             0 zero-byte files. 0 HTML pages under 500 bytes.
+5. Download errors:         Only 1 unique URL failed during mirroring:
+                            search_btn_mobile.png on style.trade-cloud.com.cn,
+                            which returns 404 on the live site itself
+                            (pre-existing broken asset, copy matches live).
+6. Offline serve test:      All 695 files served over local HTTP:
+                            695 x HTTP 200, 0 failures, correct MIME types
+                            (text/css, text/javascript, image/webp, fonts...).
+7. Rehost layout test:      www contents at root + style/i folders at root:
+                            homepage 122 local refs OK / 0 bad,
+                            news article 73 OK / 0 bad,
+                            product page 143 OK / 0 bad.
+8. Key pages spot-checked:  Home, About, Products, Moldbase and Standard
+                            Part, News, Contact, Send Inquiry, thank.html,
+                            Download — all HTTP 200 with correct titles.
+9. Zip integrity:           unzip -t passed; file count in zip matches
+                            manifest (695 website files + README +
+                            VERIFICATION + MANIFEST).
+
+REMAINING ABSOLUTE REFERENCES (intentional, same as live)
+---------------------------------------------------------
+- //www.moldburger.com/IPCount/stat.aspx?ID=7354  visitor counter (backend)
+- https://style.trade-cloud.com.cn / https://i.trade-cloud.com.cn
+  dns-prefetch hints only (no content loaded from them in the copy)
+- jquery-1.9.1.min.js inside an HTML comment (not loaded; file is included
+  in the backup anyway)
+- Language subdomains, WhatsApp, QQ, Google Analytics (external services)

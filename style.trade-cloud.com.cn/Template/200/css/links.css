@@ -1,0 +1,22 @@
+.links {
+	margin-top: 20px;
+	width: 100%;
+}
+
+.links {
+    float: right;
+}
+
+.links ul {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.links li {
+	margin-right: 10px;
+}
+
+.links li a {
+	display: block;
+	color: #fff;
+}

@@ -1,0 +1,125 @@
+﻿@font-face {
+    font-family: "iconfont1";
+    src: url('iconfont.eot'); /* IE9 */
+    src: url('iconfont.eot') format('embedded-opentype'), /* IE6-IE8 */
+    url('data:application/x-font-woff2;charset=utf-8;base64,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') format('woff2'), url('iconfont.woff') format('woff'), url('iconfont.ttf') format('truetype'), /* chrome, firefox, opera, Safari, Android, iOS 4.2+ */
+    url('iconfont.svg') format('svg'); /* iOS 4.1- */
+}
+
+.im-l .iconfont {
+    font-family: "iconfont1" !important;
+    font-size: 20px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.im-l .icon-xiaoxi21:before {
+    content: "\e506";
+}
+
+.im {
+    position: fixed;
+    right: 2px;
+    top: auto;
+    bottom: 40px;
+    z-index: 11;
+}
+
+.im-l {
+    color: #fff;
+    width: 32px;
+    height: 60px;
+    cursor: pointer;
+    background-color: #333;
+    box-shadow: 0 0 8px #333;
+    border-radius: 4px 0px 0px 4px;
+    display: block;
+    text-align: center;
+    line-height: 60px;
+    float: left;
+}
+
+    .im-l i {
+        font-size: 20px;
+    }
+
+#select {
+    display: none;
+}
+
+.im .box {
+    float: right;
+    width: 100px;
+    background-color: #333;
+    border-radius: 0 4px 4px 4px;
+    display: none;
+}
+
+    .im .box ul {
+        background-color: #fff;
+        list-style-type: none;
+        margin: 5px;
+        padding: 15px 0 1px 0;
+    }
+
+        .im .box ul li {
+            overflow: hidden;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+            .im .box ul li a {
+                text-decoration: none;
+                display: block;
+            }
+
+                .im .box ul li a span {
+                    display: block;
+                    font-size: 12px;
+                    font-weight: normal;
+                    font-family: Arial;
+                    color: #666;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 1;
+                    -webkit-box-orient: vertical;
+                }
+
+            .im .box ul li i {
+                font-size: 24px;
+                color: #f39d22;
+            }
+
+            .im .box ul li a:hover i {
+                color: #343537;
+            }
+
+#select:checked + .box {
+    display: block;
+}
+
+@media screen and (min-width:768px) {
+    .im {
+        width: 132px;
+        position: fixed;
+        right: -100px;
+        top: 250px;
+        transition: right 0.5s;
+        bottom: auto;
+        z-index: 11;
+    }
+
+        .im:hover {
+            right: 0;
+        }
+
+        .im .box {
+            position: absolute;
+            display: block;
+            width: 100px;
+            right: 0;
+            top: 0;
+        }
+}

@@ -1,0 +1,411 @@
+.bq-contact-form-box .sep-container .form-group #productRateBox .rate-bg i,
+.bq-contact-form-box .sep-container .form-group #productRateBox .rate-fill i,
+.bq-contact-form-box .sep-container .form-group #productRateShow .rating-stars i {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    display: inline-block !important;
+    width: 24px !important;
+    height: 22px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    font-style: normal !important;
+    font-weight: normal !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    color: transparent !important;
+    text-indent: -9999px;
+    vertical-align: top;
+    float: none;
+    background-color: transparent !important;
+    background-image: url("../images/star01.webp") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+}
+
+#productRateBox .rate-bg i,
+#productRateBox .rate-fill i,
+#productRateShow .rating-stars i {
+    display: inline-block !important;
+    width: 24px !important;
+    height: 22px !important;
+    min-width: 0;
+    min-height: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0;
+    box-shadow: none !important;
+    font-style: normal !important;
+    font-weight: normal !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    color: transparent !important;
+    text-indent: -9999px;
+    vertical-align: top;
+    float: none;
+    background-color: transparent !important;
+    background-image: url("../images/star01.webp") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+}
+
+    #productRateBox .rate-bg i::before,
+    #productRateBox .rate-fill i::before,
+    #productRateBox .rate-bg i::after,
+    #productRateBox .rate-fill i::after,
+    #productRateShow .rating-stars i::before,
+    #productRateShow .rating-stars i::after {
+        content: none !important;
+        display: none !important;
+    }
+
+#productRateBox .rate-bg i,
+#productRateShow .rating-stars-bg i {
+    filter: grayscale(100%) !important;
+    -webkit-filter: grayscale(100%) !important;
+    opacity: .35 !important;
+}
+
+#productRateBox .rate-fill i,
+#productRateShow .rating-stars-fill i {
+    filter: none !important;
+    -webkit-filter: none !important;
+    opacity: 1 !important;
+}
+
+#productRateBox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.4;
+    float: none;
+    width: auto;
+}
+
+    #productRateBox .ratetit {
+        font-weight: 600;
+        white-space: nowrap;
+        line-height: 22px;
+        float: none;
+    }
+
+    #productRateBox .feedbackrate {
+        position: relative;
+        display: inline-block;
+        height: 22px;
+        width: 120px;
+        cursor: pointer;
+        line-height: 0;
+        vertical-align: middle;
+        float: none;
+        padding: 0;
+        margin: 0;
+        background: none;
+        overflow: visible;
+    }
+
+    #productRateBox .rate-bg,
+    #productRateBox .rate-fill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 22px;
+        white-space: nowrap;
+        overflow: hidden;
+        float: none;
+        padding: 0;
+        margin: 0;
+        display: block;
+        line-height: 0;
+        font-size: 0;
+        background: none;
+    }
+
+    #productRateBox .rate-bg {
+        width: 100%;
+    }
+
+    #productRateBox .rate-fill {
+        width: 0;
+        overflow: hidden;
+    }
+
+    #productRateBox .feedbackratenum {
+        font-weight: 600;
+        color: #ffb400;
+        min-width: 28px;
+        line-height: 22px;
+        font-size: 14px;
+        float: none;
+    }
+
+#productRateShow.rating-box {
+    position: static !important;
+    display: block;
+    margin: 20px 0 10px;
+    padding: 0;
+    background: none !important;
+    border: 0 !important;
+    float: none;
+    width: auto;
+    line-height: 1.4;
+    color: #333;
+    font-size: 14px;
+}
+
+#productRateShow .rating-stars-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    float: none;
+}
+
+#productRateShow .rating-ratetit {
+    font-weight: 600;
+    white-space: nowrap;
+    line-height: 22px;
+    font-size: 14px;
+    color: #333;
+    float: none;
+}
+
+#productRateShow .rating-stars {
+    --ratescore: 5;
+    position: relative;
+    display: inline-block;
+    height: 22px;
+    width: 120px;
+    vertical-align: middle;
+    line-height: 0;
+    font-size: 0;
+    overflow: hidden;
+    float: none;
+}
+
+#productRateShow .rating-stars-bg,
+#productRateShow .rating-stars-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 22px;
+    white-space: nowrap;
+    overflow: hidden;
+    display: block;
+    line-height: 0;
+    font-size: 0;
+    float: none;
+    padding: 0;
+    margin: 0;
+}
+
+#productRateShow .rating-stars-bg {
+    width: 120px;
+}
+
+#productRateShow .rating-stars-fill {
+    width: calc(120px * var(--ratescore) / 5);
+    max-width: 120px;
+}
+
+#productRateShow .rating-ratenum {
+    font-weight: 600;
+    color: #ffb400;
+    line-height: 22px;
+    font-size: 14px;
+    min-width: 28px;
+    float: none;
+}
+
+#productRateShow .rating-ratecount {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 13px;
+    color: #999;
+    line-height: 22px;
+    float: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    #productRateBox,
+    #productRateShow.rating-box {
+        display: flex !important;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 6px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow: visible;
+    }
+
+    #productRateShow .rating-stars-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 6px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #productRateBox .ratetit,
+    #productRateShow .rating-ratetit {
+        flex: 0 0 auto;
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    #productRateBox .feedbackrate,
+    #productRateShow .rating-stars {
+        width: 100px !important;
+        height: 20px !important;
+        flex: 0 0 auto;
+        max-width: 100%;
+    }
+
+    #productRateBox .rate-bg,
+    #productRateBox .rate-fill,
+    #productRateShow .rating-stars-bg,
+    #productRateShow .rating-stars-fill {
+        height: 20px !important;
+        max-width: 100%;
+    }
+
+    #productRateBox .rate-bg,
+    #productRateShow .rating-stars-bg {
+        width: 100px !important;
+    }
+
+    #productRateShow .rating-stars-fill {
+        width: calc(100px * var(--ratescore) / 5) !important;
+        max-width: 100px !important;
+    }
+
+    .bq-contact-form-box .sep-container .form-group #productRateBox .rate-bg i,
+    .bq-contact-form-box .sep-container .form-group #productRateBox .rate-fill i,
+    .bq-contact-form-box .sep-container .form-group #productRateShow .rating-stars i {
+        width: 20px !important;
+        height: 20px !important;
+        text-indent: 0 !important;
+        overflow: hidden;
+    }
+
+    #productRateBox .rate-bg i,
+    #productRateBox .rate-fill i,
+    #productRateShow .rating-stars i {
+        width: 20px !important;
+        height: 20px !important;
+        text-indent: 0 !important;
+        overflow: hidden;
+    }
+
+    #productRateBox .feedbackratenum,
+    #productRateShow .rating-ratenum {
+        font-size: 13px;
+        line-height: 20px;
+        min-width: 24px;
+        flex: 0 0 auto;
+    }
+
+    #productRateShow .rating-ratecount {
+        font-size: 12px;
+        line-height: 20px;
+        flex: 0 0 auto;
+        color: #999;
+    }
+}
+#form-group-rating {
+    width: 100% !important;
+    float: none !important;
+    clear: both;
+    text-align: left !important;
+    margin-bottom: 15px;
+    overflow: visible;
+}
+
+#form-group-rating #productRateBox {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    float: none !important;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+#form-group-rating #productRateBox .ratetit,
+#form-group-rating #productRateBox .feedbackratenum {
+    float: none !important;
+    text-align: left !important;
+}
+
+#form-group-submit {
+    width: 100% !important;
+    float: none !important;
+    clear: both;
+    text-align: center !important;
+    margin-top: 10px;
+}
+
+#form-group-submit #submit.btn.btn-submit {
+    float: none !important;
+    display: inline-block;
+    margin: 0 auto;
+    width: auto;
+    min-width: 180px;
+}
+
+@media screen and (max-width: 360px) {
+    #productRateBox .feedbackrate,
+    #productRateShow .rating-stars {
+        width: 80px !important;
+        height: 18px !important;
+    }
+
+    #productRateBox .rate-bg,
+    #productRateBox .rate-fill,
+    #productRateShow .rating-stars-bg,
+    #productRateShow .rating-stars-fill {
+        height: 18px !important;
+    }
+
+    #productRateBox .rate-bg,
+    #productRateShow .rating-stars-bg {
+        width: 80px !important;
+    }
+
+    #productRateShow .rating-stars-fill {
+        width: calc(80px * var(--ratescore) / 5) !important;
+        max-width: 80px !important;
+    }
+
+    .bq-contact-form-box .sep-container .form-group #productRateBox .rate-bg i,
+    .bq-contact-form-box .sep-container .form-group #productRateBox .rate-fill i,
+    .bq-contact-form-box .sep-container .form-group #productRateShow .rating-stars i {
+        width: 16px !important;
+        height: 18px !important;
+    }
+
+    #productRateBox .rate-bg i,
+    #productRateBox .rate-fill i,
+    #productRateShow .rating-stars i {
+        width: 16px !important;
+        height: 18px !important;
+    }
+}
